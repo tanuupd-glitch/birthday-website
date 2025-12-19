@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Prajjwal ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Rex_Banner/I_Think_They_Call_This_Love/Rex_Banner_-_I_Think_They_Call_This_Love.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- FIRST SCREEN -->
+<div class="card" id="mainCard">
+    <h1>🎉 Happy Birthday Prajjwal 🎉</h1>
+    <p class="subtitle">Distance means nothing when love means everything ❤️</p>
+    <button onclick="openHeart()">Open My Heart 💌</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="card hidden" id="contentCard">
+    <img src="love-letter.png" class="letter">
+
+    <h2>⏳ Until We Meet</h2>
+    <p id="countdown"></p>
+
+    <h2>💖 Reasons I Love You</h2>
+    <p id="reason"></p>
+    <button onclick="nextReason()">Next 💕</button>
+
+    <button onclick="finalScreen()">One Last Thing… ❤️</button>
+</div>
+
+<!-- FINAL QUESTION -->
+<div class="card hidden" id="finalCard">
+    <h2>💖 Will you be mine forever,Baby?</h2>
+
+    <div class="choices">
+        <button id="yesBtn" onclick="chooseYes()">YES 💍</button>
+        <button onclick="chooseNo()">NO 🙃</button>
+    </div>
+
+    <p id="warning" class="hidden warning"></p>
+
+    <div id="yayScreen" class="hidden">
+        <h1>🎉 YAYYYY!!! 🎉</h1>
+        <p class="yes">Forever us ❤️</p>
+        <div class="yay">💖💘💍💞💖</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

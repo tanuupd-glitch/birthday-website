@@ -1,0 +1,143 @@
+body {
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 25px;
+    text-align: center;
+    width: 360px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    animation: fadeIn 1s ease;
+    z-index: 10;
+}
+
+.hidden {
+    display: none;
+}
+
+h1, h2 {
+    color: #ff4d6d;
+}
+
+.subtitle {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* BUTTONS */
+button {
+    background: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(255,77,109,0.6);
+}
+
+#yesBtn {
+    transition: transform 0.3s ease;
+}
+
+/* IMAGE */
+.letter {
+    width: 100%;
+    border-radius: 15px;
+    margin: 15px 0;
+    animation: pop 1s ease;
+}
+
+#countdown {
+    font-weight: bold;
+    color: #ff4d6d;
+}
+
+#reason {
+    font-style: italic;
+    margin: 10px 0;
+    animation: slideUp 0.6s ease;
+}
+
+/* FINAL */
+.choices {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+.warning {
+    color: #e63950;
+    font-weight: bold;
+    margin-top: 15px;
+    animation: shake 0.4s;
+}
+
+.yes {
+    font-size: 22px;
+    margin-top: 15px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.yay {
+    font-size: 30px;
+    margin-top: 10px;
+    animation: pop 1s infinite alternate;
+}
+
+/* FLOATING HEARTS */
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 20px;
+    animation: floatUp linear forwards;
+    opacity: 0.8;
+}
+
+/* ANIMATIONS */
+@keyframes floatUp {
+    to { transform: translateY(-110vh); opacity: 0; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+    from { transform: scale(0.8); }
+    to { transform: scale(1); }
+}
+
+@keyframes heartbeat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
